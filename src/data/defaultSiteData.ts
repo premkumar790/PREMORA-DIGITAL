@@ -500,7 +500,7 @@ export const DEFAULT_SITE_DATA: SiteData = {
     aboutHeading: 'BEHIND THE DIGITAL EXPERIENCE.',
     aboutIntro:
       "I'm Prem Kumar, founder of Premora Digital — a BCA student and freelance digital solutions specialist based in Phusro, Bokaro, Jharkhand, India. I combine AI creative workflows, responsive web engineering, data analytics, and design into unified solutions.\n\nYour Vision. Our Digital Innovation — every idea deserves thoughtful execution where creativity meets modern technology.",
-    profilePhotoUrl: '/src/assets/images/prem_editorial_portrait_1796653972308.jpg',
+    profilePhotoUrl: 'src/assets/images/prem_editorial_portrait_1796653972308.png',
     heroBackdropUrl: '/src/assets/images/showcase_ai_architecture_1796654885735.jpg',
     whatsappNumber: '',
     resumeUrl: '',
